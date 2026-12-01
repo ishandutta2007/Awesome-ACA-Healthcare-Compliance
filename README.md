@@ -134,24 +134,15 @@ A curated list of the best open-source Affordable Care Act (ACA) & healthcare co
 
 ## SaaS / Hosted Platforms
 
-
-
-* [ADP Health Compliance](https://adp.com) - Integrated payroll, benefits, and ACA compliance solution automating monthly workforce eligibility monitoring, affordability alerts, and IRS reporting.
-
-* [Tango Health (Benefitfocus)](https://benefitfocus.com) - Full-service ACA compliance software and managed service offering automated data aggregation, line-code generation, and IRS penalty resolution.
-
-* [Benefitfocus ACA Compliance](https://benefitfocus.com) - Cloud benefits administration platform featuring integrated ACA eligibility tracking, measurement period alerts, and 1094-C/1095-C e-filing.
-
-* [Equifax Workforce Solutions (ACA Management)](https://equifax.com) - Enterprise compliance platform integrating payroll, HR, and benefits data to manage ACA eligibility, affordability safe harbors, and IRS filings.
-
-* [SyncStream](https://syncstream.io) - Cloud-based ACA compliance and workforce reporting platform automating employee measurement periods, 1095-C generation, and state individual mandate filings.
-
-* [Trusaic](https://trusaic.com) - Dedicated ACA compliance and regulatory reporting platform providing monthly workforce monitoring, IRS Letter 226J penalty mitigation, and AIR e-filing.
-
-* [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) - Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance.
-
-* [Greenshades](https://greenshades.com) - Payroll and tax compliance platform supporting year-end 1094-C/1095-C preparation, employee self-service portal delivery, and federal/state e-filing.
-
-* [BoomTax](https://boomtax.com) - Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching.
-
-* [Sovos ACA Compliance](https://sovos.com) - Enterprise regulatory tax reporting software handling federal IRS AIR transmissions and state-level healthcare mandate reporting (CA, NJ, MA, RI, DC).
+| Platform | Overview | Pricing | Free Tier Limits |
+| :--- | :--- | :--- | :--- |
+| [ADP Health Compliance](https://adp.com) | Integrated payroll, benefits, and ACA compliance solution automating monthly workforce eligibility monitoring, affordability alerts, and IRS reporting. | Starts ~$19–$23 PEPM (Workforce Now core; ~$23–$30+ PEPM with ACA/benefits modules, +10%–20% setup fee; Vendr median ~$51,000+/yr) | 0-day free trial (no free tier; requires custom sales demo and consultation) |
+| [Tango Health (Benefitfocus)](https://benefitfocus.com) | Full-service ACA compliance software and managed service offering automated data aggregation, line-code generation, and IRS penalty resolution. | Core platform ~$2–$4+ PUPM via Benefitfocus; ACA managed services quoted by PEPY/per-form (legacy Decision Assist Standard had $0 baseline tier) | 0-day free trial (no free tier; requires sales demo and PHI/payroll data scoping) |
+| [Benefitfocus ACA Compliance](https://benefitfocus.com) | Cloud benefits administration platform featuring integrated ACA eligibility tracking, measurement period alerts, and 1094-C/1095-C e-filing. | Core benefits admin starts ~$2–$4+ PUPM; standalone or bundled ACA compliance quoted by employee lives under management | 0-day free trial (no free tier; requires sales demo and SOC 2/PHI data scoping) |
+| [Equifax Workforce Solutions (ACA Management)](https://equifax.com) | Enterprise compliance platform integrating payroll, HR, and benefits data to manage ACA eligibility, affordability safe harbors, and IRS filings. | Mid-tier Workforce Solutions contracts start ~$10,000–$50,000+/yr (+$5,000–$50,000 onboarding; smaller self-serve I-9 HQ starts ~$8.50/mo) | 0-day free trial for B2B ACA Management (sales demo only; 7-day trial applies strictly to consumer credit tools) |
+| [SyncStream](https://syncstream.io) | Cloud-based ACA compliance and workforce reporting platform automating employee measurement periods, 1095-C generation, and state individual mandate filings. | Parent Selerix platform benchmarked at ~$3–$8 PEPM (+$1,000–$15,000+ implementation); SyncStream/HRlogics ACA quoted annually by headcount | 0-day free trial (no free tier; requires custom sales demo) |
+| [Trusaic](https://trusaic.com) | Dedicated ACA compliance and regulatory reporting platform providing monthly workforce monitoring, IRS Letter 226J penalty mitigation, and AIR e-filing. | Municipal/public-sector ACA tracking contracts start ~$1,000–$1,300/mo (~$12,000+/yr), scaling by headcount and tier (*ACA Essential* vs. *ACA Complete*) | 0-day free trial (no free tier; requires sales demo and penalty-risk assessment) |
+| [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) | Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance. | Starts at $1,500/yr (entry-level annual subscription); optional print-and-mail fulfillment ~$3.50/form | 0-day self-serve free trial (no free tier; offers free consultation and custom software demo) |
+| [Greenshades](https://greenshades.com) | Payroll and tax compliance platform supporting year-end 1094-C/1095-C preparation, employee self-service portal delivery, and federal/state e-filing. | HR Plus starts at $4 PEPM (basic ACA) and HR Complete at $6 PEPM (advanced ACA); Payroll & HR $7–$13+ PEPM; 1095-C hosting $0.99/form (+~18% setup fee) | 0-day free trial (no free tier; requires guided sales demo) |
+| [BoomTax](https://boomtax.com) | Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching. | Volume-tiered pay-per-form starting as low as $0.69/form for 1095-B/1095-C e-filing (no annual subscription or setup fees) | Unlimited-day free-to-start tier (free account setup, Excel/XML/QuickBooks import & IRS validation; pay only to e-file, download, or print/mail) |
+| [Sovos ACA Compliance](https://sovos.com) | Enterprise regulatory tax reporting software handling federal IRS AIR transmissions and state-level healthcare mandate reporting (CA, NJ, MA, RI, DC). | Enterprise suite starts ~$15,000–$60,000/yr (+$10,000–$40,000 setup); self-serve *eFileMyForms* starts at $3.49/form e-file or $4.74/form print/mail (1–10 forms), down to $0.62/form at 5,000+ (+$99/state + $1.49/form) | 0-day free trial for enterprise suite (eFileMyForms allows free account setup & data entry before checkout; 7-day trial only on separate ReportMyUP tool) |
