@@ -44,89 +44,76 @@ A curated list of the best open-source Affordable Care Act (ACA) & healthcare co
 
 ## Open-Source Software
 
-
-
 ### Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking
 
-
-
-* [Odoo HR & Payroll](https://odoo.com) - Modular open-source ERP and HR suite supporting full-time/part-time employee classification, employer-sponsored healthcare deductions, and compliance reporting. ([Source Code](https://github.com))
-
-* [Frappe HR](https://frappehr.com) - Modern, open-source HR and payroll software for managing employee benefit plans, salary components, work hours, and eligibility tracking. ([Source Code](https://github.com))
-
-* [OrangeHRM](https://orangehrm.com) - Comprehensive open-source Human Resource Management system featuring employee eligibility records, health benefits administration, and custom audit reports. ([Source Code](https://github.com))
-
-* [Sentrifugo](http://sentrifugo.com) - Free and open-source human resource management system with employee self-service, benefits management, and workforce analytics. ([Source Code](https://github.com))
-
-* [IceHrm](https://icehrm.com) - Open-source HRIS platform supporting employee status tracking, payroll benefit deductions, and hours-of-service monitoring for ALE status. ([Source Code](https://github.com))
-
-* [Horilla](https://horilla.com) - Free, open-source Django HR and payroll software supporting employee attendance tracking and recurring health insurance allowance/deduction rules. ([Source Code](https://github.com))
-
-* [Apache OFBiz HR](https://apache.org) - Enterprise open-source automation suite with built-in payroll processing, employee benefit packages, and regulatory reporting. ([Source Code](https://github.com))
-
-* [Dolibarr HRM](https://dolibarr.org) - Open-source ERP and HR module for managing employee contracts, working hours, and social/healthcare contributions. ([Source Code](https://github.com))
-
-
+* [Odoo HR & Payroll](https://www.odoo.com) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Modular open-source ERP and HR suite supporting full-time/part-time employee classification, employer-sponsored healthcare deductions, and compliance reporting. ([Source Code](https://github.com/odoo/odoo))
+* [ERPNext](https://erpnext.com) [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) - Full-featured open-source ERP platform integrating employee records, payroll structures, leave/attendance logs, and statutory benefit deductions. ([Source Code](https://github.com/frappe/erpnext))
+* [Akaunting](https://akaunting.com) [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) - Open-source online accounting and payroll platform supporting employee expense tracking, payroll tax deductions, and benefit cost reporting. ([Source Code](https://github.com/akaunting/akaunting))
+* [Frappe HR](https://frappehr.com) [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) - Modern, open-source HR and payroll software for managing employee benefit plans, salary components, work hours, and eligibility tracking. ([Source Code](https://github.com/frappe/hrms))
+* [Ever Gauzy](https://gauzy.co) [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers) - Open-source business management platform (ERP/HRM/PM) with employee time tracking, payroll workflows, and workforce compliance reporting. ([Source Code](https://github.com/ever-co/ever-gauzy))
+* [Dolibarr HRM](https://www.dolibarr.org) [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) - Open-source ERP and HR module for managing employee contracts, working hours, and social/healthcare contributions. ([Source Code](https://github.com/Dolibarr/dolibarr))
+* [Horilla](https://www.horilla.com) [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers) - Free, open-source Django HR and payroll software supporting employee attendance tracking and recurring health insurance allowance/deduction rules. ([Source Code](https://github.com/horilla/horilla-hr))
+* [OrangeHRM](https://www.orangehrm.com) [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) - Comprehensive open-source Human Resource Management system featuring employee eligibility records, health benefits administration, and custom audit reports. ([Source Code](https://github.com/orangehrm/orangehrm))
+* [Apache OFBiz HR](https://ofbiz.apache.org) [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers) - Enterprise open-source automation suite with built-in payroll processing, employee benefit packages, and regulatory reporting. ([Source Code](https://github.com/apache/ofbiz-framework))
+* [IceHrm](https://icehrm.com) [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) - Open-source HRIS platform supporting employee status tracking, payroll benefit deductions, and hours-of-service monitoring for ALE status. ([Source Code](https://github.com/gamonoid/icehrm))
+* [Sentrifugo](http://www.sentrifugo.com) [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers) - Free and open-source human resource management system with employee self-service, benefits management, and workforce analytics. ([Source Code](https://github.com/sapplica/sentrifugo))
 
 ### Healthcare Data Interoperability, Claims & Compliance Engines
 
-
-
-* [HAPI FHIR](https://hapifhir.io) - Complete open-source Java implementation of the HL7 FHIR standard for healthcare data exchange, payer-to-payer interoperability, and CMS/ACA compliance. ([Source Code](https://github.com))
-
-* [OpenHIM](http://openhim.org) - Open-source Health Information Mediator providing secure interoperability, transaction logging, and audit trails across healthcare and insurance systems. ([Source Code](https://github.com))
-
-* [LinuxForHealth FHIR Server](https://github.io) - Modular, high-performance open-source FHIR R4 server built to support healthcare payer and provider regulatory compliance. ([Source Code](https://github.com))
-
-* [OpenEMR](https://open-emr.org) - ONC-certified, open-source electronic health records and medical practice management solution with HIPAA compliance and EDI X12 billing support. ([Source Code](https://github.com))
-
-* [openIMIS](https://openimis.org) - Open-source Insurance Management Information System for managing health insurance beneficiaries, claims, contributions, and policy compliance. ([Source Code](https://github.com))
-
-* [pyx12](https://github.com) - Open-source Python HIPAA X12 document validator and converter for healthcare eligibility (270/271), enrollment (834), and claims (837) files.
-
-
+* [Lynis](https://cisofy.com/lynis/) [![GitHub stars](https://img.shields.io/github/stars/CISOfy/lynis?style=social&color=white)](https://github.com/CISOfy/lynis/stargazers) - Open-source security auditing tool assisting healthcare and HR infrastructure teams with HIPAA, ISO 27001, and PCI DSS compliance hardening. ([Source Code](https://github.com/CISOfy/lynis))
+* [OpenMed](https://github.com/maziyarpanahi/openmed) [![GitHub stars](https://img.shields.io/github/stars/maziyarpanahi/openmed?style=social&color=white)](https://github.com/maziyarpanahi/openmed/stargazers) - Local-first open-source healthcare AI toolkit for clinical named-entity recognition and HIPAA PII/PHI de-identification on self-hosted hardware.
+* [OpenEMR](https://www.open-emr.org) [![GitHub stars](https://img.shields.io/github/stars/openemr/openemr?style=social&color=white)](https://github.com/openemr/openemr/stargazers) - ONC-certified, open-source electronic health records and medical practice management solution with HIPAA compliance and EDI X12 billing support. ([Source Code](https://github.com/openemr/openemr))
+* [CISO Assistant](https://intuitem.com) [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers) - Open-source GRC platform for risk management, privacy, and audit tracking with built-in control mapping for HIPAA, SOC 2, and NIST CSF. ([Source Code](https://github.com/intuitem/ciso-assistant-community))
+* [Synthea](https://synthetichealth.github.io/synthea/) [![GitHub stars](https://img.shields.io/github/stars/synthetichealth/synthea?style=social&color=white)](https://github.com/synthetichealth/synthea/stargazers) - Synthetic patient population and claims simulator generating realistic HL7 FHIR and C-CDA datasets for testing payer/ACA compliance pipelines. ([Source Code](https://github.com/synthetichealth/synthea))
+* [Medplum](https://www.medplum.com) [![GitHub stars](https://img.shields.io/github/stars/medplum/medplum?style=social&color=white)](https://github.com/medplum/medplum/stargazers) - Open-source FHIR-native healthcare developer platform for building HIPAA-compliant clinical, payer, and benefits interoperability applications. ([Source Code](https://github.com/medplum/medplum))
+* [HAPI FHIR](https://hapifhir.io) [![GitHub stars](https://img.shields.io/github/stars/hapifhir/hapi-fhir?style=social&color=white)](https://github.com/hapifhir/hapi-fhir/stargazers) - Complete open-source Java implementation of the HL7 FHIR standard for healthcare data exchange, payer-to-payer interoperability, and CMS/ACA compliance. ([Source Code](https://github.com/hapifhir/hapi-fhir))
+* [OpenMRS](https://openmrs.org) [![GitHub stars](https://img.shields.io/github/stars/openmrs/openmrs-core?style=social&color=white)](https://github.com/openmrs/openmrs-core/stargazers) - Open-source electronic medical record platform supporting HL7 FHIR interoperability, patient coverage workflows, and regulatory reporting. ([Source Code](https://github.com/openmrs/openmrs-core))
+* [Microsoft FHIR Server](https://github.com/microsoft/fhir-server) [![GitHub stars](https://img.shields.io/github/stars/microsoft/fhir-server?style=social&color=white)](https://github.com/microsoft/fhir-server/stargazers) - Open-source .NET Core implementation of the HL7 FHIR standard designed for scalable payer and provider health data interoperability.
+* [Firely .NET SDK](https://fire.ly) [![GitHub stars](https://img.shields.io/github/stars/FirelyTeam/firely-net-sdk?style=social&color=white)](https://github.com/FirelyTeam/firely-net-sdk/stargazers) - Official .NET SDK for HL7 FHIR parsing, profile validation, and healthcare payer/provider interoperability workflows. ([Source Code](https://github.com/FirelyTeam/firely-net-sdk))
+* [CMS Price Transparency Guide](https://github.com/CMSgov/price-transparency-guide) [![GitHub stars](https://img.shields.io/github/stars/CMSgov/price-transparency-guide?style=social&color=white)](https://github.com/CMSgov/price-transparency-guide/stargazers) - Official CMS technical implementation guide and JSON schemas for ACA/tri-departmental Transparency in Coverage machine-readable files.
+* [LinuxForHealth FHIR Server](https://linuxforhealth.github.io/FHIR/) [![GitHub stars](https://img.shields.io/github/stars/LinuxForHealth/FHIR?style=social&color=white)](https://github.com/LinuxForHealth/FHIR/stargazers) - Modular, high-performance open-source FHIR R4 server built to support healthcare payer and provider regulatory compliance. ([Source Code](https://github.com/LinuxForHealth/FHIR))
+* [pyx12](https://github.com/azoner/pyx12) [![GitHub stars](https://img.shields.io/github/stars/azoner/pyx12?style=social&color=white)](https://github.com/azoner/pyx12/stargazers) - Open-source Python HIPAA X12 document validator and converter for healthcare eligibility (270/271), enrollment (834), and claims (837) files.
+* [OpenHIM](http://openhim.org) [![GitHub stars](https://img.shields.io/github/stars/jembi/openhim-core-js?style=social&color=white)](https://github.com/jembi/openhim-core-js/stargazers) - Open-source Health Information Mediator providing secure interoperability, transaction logging, and audit trails across healthcare and insurance systems. ([Source Code](https://github.com/jembi/openhim-core-js))
+* [CMS Beneficiary FHIR Data (BFD)](https://github.com/CMSgov/beneficiary-fhir-data) [![GitHub stars](https://img.shields.io/github/stars/CMSgov/beneficiary-fhir-data?style=social&color=white)](https://github.com/CMSgov/beneficiary-fhir-data/stargazers) - Official CMS API serving beneficiary demographic, enrollment, and claims data in HL7 FHIR format.
+* [openIMIS](https://openimis.org) [![GitHub stars](https://img.shields.io/github/stars/openimis/openimis-dist_dkr?style=social&color=white)](https://github.com/openimis/openimis-dist_dkr/stargazers) - Open-source Insurance Management Information System for managing health insurance beneficiaries, claims, contributions, and policy compliance. ([Source Code](https://github.com/openimis/openimis-dist_dkr))
 
 ### IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries
 
-
-
-* [pdf-lib](https://github.com) - JavaScript library for programmatically populating official IRS Form 1094-C, 1095-C, and 1095-B PDF templates with Offer of Coverage (Line 14) and Safe Harbor (Line 16) codes.
-
-* [pdftk](https://gitlab.com) - Command-line tool for merging FDF/XFDF employee health coverage data directly into official IRS ACA PDF forms.
-
-* [ReportLab](https://reportlab.com) - Open-source Python library for generating batch employee healthcare coverage statements and printable 1095-C recipient copies. ([Source Code](https://github.com))
-
-* [lxml](https://lxml.de) - High-performance Python XML toolkit for building and validating IRS AIR (ACA Information Returns) XML schema transmissions against XSD definitions. ([Source Code](https://github.com))
-
-* [xmlschema](https://github.com) - Python library for validating generated 1094-C/1095-C XML manifest and form data files against official IRS AIR XSD schemas.
-
-* [Documenso](https://documenso.com) - Open-source electronic signature platform useful for collecting employee electronic consent for digital Form 1095-C delivery and HIPAA authorizations. ([Source Code](https://github.com))
-
-
+* [Documenso](https://documenso.com) [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers) - Open-source electronic signature platform useful for collecting employee electronic consent for digital Form 1095-C delivery and HIPAA authorizations. ([Source Code](https://github.com/documenso/documenso))
+* [pypdf](https://pypdf.readthedocs.io) [![GitHub stars](https://img.shields.io/github/stars/py-pdf/pypdf?style=social&color=white)](https://github.com/py-pdf/pypdf/stargazers) - Pure-Python PDF library for programmatically filling, merging, splitting, and encrypting IRS Form 1094-C and 1095-C recipient packages. ([Source Code](https://github.com/py-pdf/pypdf))
+* [WeasyPrint](https://weasyprint.org) [![GitHub stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers) - HTML/CSS-to-PDF rendering engine for generating batch employee healthcare coverage statements and Form 1095-C notices. ([Source Code](https://github.com/Kozea/WeasyPrint))
+* [pdfcpu](https://pdfcpu.io) [![GitHub stars](https://img.shields.io/github/stars/pdfcpu/pdfcpu?style=social&color=white)](https://github.com/pdfcpu/pdfcpu/stargazers) - Go PDF processor and CLI for batch-filling AcroForms, validating, and merging official IRS ACA PDF returns. ([Source Code](https://github.com/pdfcpu/pdfcpu))
+* [pdf-lib](https://pdf-lib.js.org) [![GitHub stars](https://img.shields.io/github/stars/Hopding/pdf-lib?style=social&color=white)](https://github.com/Hopding/pdf-lib/stargazers) - JavaScript library for programmatically populating official IRS Form 1094-C, 1095-C, and 1095-B PDF templates with Offer of Coverage (Line 14) and Safe Harbor (Line 16) codes. ([Source Code](https://github.com/Hopding/pdf-lib))
+* [QPDF](https://qpdf.sourceforge.io) [![GitHub stars](https://img.shields.io/github/stars/qpdf/qpdf?style=social&color=white)](https://github.com/qpdf/qpdf/stargazers) - Structural C++ PDF transformation and encryption utility for securing employee Form 1095-C PDFs prior to electronic delivery. ([Source Code](https://github.com/qpdf/qpdf))
+* [lxml](https://lxml.de) [![GitHub stars](https://img.shields.io/github/stars/lxml/lxml?style=social&color=white)](https://github.com/lxml/lxml/stargazers) - High-performance Python XML toolkit for building and validating IRS AIR (ACA Information Returns) XML schema transmissions against XSD definitions. ([Source Code](https://github.com/lxml/lxml))
+* [xhtml2pdf](https://github.com/xhtml2pdf/xhtml2pdf) [![GitHub stars](https://img.shields.io/github/stars/xhtml2pdf/xhtml2pdf?style=social&color=white)](https://github.com/xhtml2pdf/xhtml2pdf/stargazers) - Python HTML-to-PDF generator built atop ReportLab for producing printable employee benefits and Form 1095-C disclosures.
+* [xmlschema](https://github.com/sissaschool/xmlschema) [![GitHub stars](https://img.shields.io/github/stars/sissaschool/xmlschema?style=social&color=white)](https://github.com/sissaschool/xmlschema/stargazers) - Python library for validating generated 1094-C/1095-C XML manifest and form data files against official IRS AIR XSD schemas.
+* [pdftk](https://gitlab.com/pdftk-java/pdftk) [![GitLab stars](https://img.shields.io/gitlab/stars/pdftk-java/pdftk?style=social&color=white)](https://gitlab.com/pdftk-java/pdftk/-/starrers) - Command-line tool for merging FDF/XFDF employee health coverage data directly into official IRS ACA PDF forms.
+* [python-xmlsec](https://github.com/xmlsec/python-xmlsec) [![GitHub stars](https://img.shields.io/github/stars/xmlsec/python-xmlsec?style=social&color=white)](https://github.com/xmlsec/python-xmlsec/stargazers) - Python bindings for XML Security Library (XMLDSig/WS-Security) used to digitally sign IRS AIR A2A SOAP transmission envelopes.
+* [ReportLab](https://www.reportlab.com) [![GitHub stars](https://img.shields.io/github/stars/MrBitBucket/reportlab-mirror?style=social&color=white)](https://github.com/MrBitBucket/reportlab-mirror/stargazers) - Open-source Python library for generating batch employee healthcare coverage statements and printable 1095-C recipient copies. ([Source Code Mirror](https://github.com/MrBitBucket/reportlab-mirror))
 
 ### ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines
 
-
-
-* [PolicyEngine US](https://github.com) - Open-source microsimulation model of the US tax and healthcare benefit system including ACA Premium Tax Credits (PTC), Federal Poverty Level (FPL) thresholds, and Medicaid rules.
-
-* [Tax-Calculator](https://github.com) - Open-source US federal individual income tax simulation model useful for modeling ACA affordability safe harbors (W-2, Rate of Pay, FPL).
-
-* [OpenFisca US](https://github.com) - Open-source rules-as-code engine framework for encoding statutory ACA Full-Time Equivalent (FTE) thresholds, look-back measurement periods, and affordability rules.
-
-* [OpenTaxSolver](http://sourceforge.net) - Free, open-source program for calculating US Federal tax schedules including ACA health coverage reporting inputs. ([Source Code](https://sourceforge.net))
-
-
+* [Tax-Calculator](https://taxcalc.pslmodels.org) [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers) - Open-source US federal individual income tax simulation model useful for modeling ACA affordability safe harbors (W-2, Rate of Pay, FPL). ([Source Code](https://github.com/PSLmodels/Tax-Calculator))
+* [OpenFisca Core](https://openfisca.org) [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers) - Open-source rules-as-code engine framework for encoding statutory ACA Full-Time Equivalent (FTE) thresholds, look-back measurement periods, and affordability rules. ([Source Code](https://github.com/openfisca/openfisca-core))
+* [PolicyEngine US](https://policyengine.org) [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers) - Open-source microsimulation model of the US tax and healthcare benefit system (evolved from OpenFisca-US) including ACA Premium Tax Credits (PTC), Federal Poverty Level (FPL) thresholds, and Medicaid rules. ([Source Code](https://github.com/PolicyEngine/policyengine-us))
+* [PolicyEngine App](https://app.policyengine.org) [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-app?style=social&color=white)](https://github.com/PolicyEngine/policyengine-app/stargazers) - Interactive open-source web interface for computing household ACA Premium Tax Credit subsidies, Medicaid eligibility, and marginal tax impacts. ([Source Code](https://github.com/PolicyEngine/policyengine-app))
+* [CMS Consent-Based Verification (Emmy)](https://github.com/DSACMS/iv-cbv-payroll) [![GitHub stars](https://img.shields.io/github/stars/DSACMS/iv-cbv-payroll?style=social&color=white)](https://github.com/DSACMS/iv-cbv-payroll/stargazers) - CMS Digital Service open-source prototype enabling benefit applicants to verify income directly through payroll providers.
+* [USAGov Benefits Eligibility Estimator](https://github.com/GSA-TTS/usagov-benefits-eligibility) [![GitHub stars](https://img.shields.io/github/stars/GSA-TTS/usagov-benefits-eligibility?style=social&color=white)](https://github.com/GSA-TTS/usagov-benefits-eligibility/stargazers) - Federal GSA/TTS open-source eligibility screening tool for U.S. government healthcare and assistance programs.
+* [MyFriendBen Benefits API](https://github.com/MyFriendBen/benefits-api) [![GitHub stars](https://img.shields.io/github/stars/MyFriendBen/benefits-api?style=social&color=white)](https://github.com/MyFriendBen/benefits-api/stargazers) - Open-source rules API evaluating household eligibility across ACA, Medicaid, SNAP, and tax credit programs.
+* [OpenTaxSolver](https://opentaxsolver.sourceforge.net) [![GitHub stars](https://img.shields.io/github/stars/robertdigital/OpenTaxSolver?style=social&color=white)](https://github.com/robertdigital/OpenTaxSolver/stargazers) - Free, open-source program for calculating US Federal tax schedules including ACA health coverage reporting inputs. ([Official SourceForge](https://sourceforge.net/projects/opentaxsolver/) / [GitHub Mirror](https://github.com/robertdigital/OpenTaxSolver))
 
 ### Employee Time & Hours-of-Service Tracking Tools
 
-
-
-* [Kimai](https://kimai.org) - Web-based multi-user time-tracking application for accurately logging variable-hour employee hours of service (30+ hours/week threshold) across ACA measurement periods. ([Source Code](https://github.com))
-
-* [TimeTagger](https://timetagger.app) - Open-source, self-hosted time tracker with queryable reporting to audit monthly employee hours for Applicable Large Employer (ALE) determinations. ([Source Code](https://github.com))
-
-* [anuko Time Tracker](https://anuko.com) - Open-source web-based time tracking system for monitoring part-time and seasonal employee hours across stability and measurement periods. ([Source Code](https://github.com))
+* [ActivityWatch](https://activitywatch.net) [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers) - Cross-platform, privacy-first automated time tracker for auditing employee work hours locally. ([Source Code](https://github.com/ActivityWatch/activitywatch))
+* [OpenProject](https://www.openproject.org) [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers) - Enterprise open-source project and workforce management suite with detailed employee time-tracking and reporting logs. ([Source Code](https://github.com/opf/openproject))
+* [Invoice Ninja](https://invoiceninja.com) [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) - Open-source time-tracking and billing platform for recording staff hours, timesheets, and payroll export summaries. ([Source Code](https://github.com/invoiceninja/invoiceninja))
+* [Solidtime](https://www.solidtime.io) [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers) - Modern self-hosted open-source time tracker for monitoring team hours across weekly and monthly ACA look-back thresholds. ([Source Code](https://github.com/solidtime-io/solidtime))
+* [Kimai](https://www.kimai.org) [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) - Web-based multi-user time-tracking application for accurately logging variable-hour employee hours of service (30+ hours/week threshold) across ACA measurement periods. ([Source Code](https://github.com/kimai/kimai))
+* [TimeTagger](https://timetagger.app) [![GitHub stars](https://img.shields.io/github/stars/almarklein/timetagger?style=social&color=white)](https://github.com/almarklein/timetagger/stargazers) - Open-source, self-hosted time tracker with queryable reporting to audit monthly employee hours for Applicable Large Employer (ALE) determinations. ([Source Code](https://github.com/almarklein/timetagger))
+* [Traggo](https://traggo.net) [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers) - Tag-based self-hosted time tracker with queryable dashboards for auditing part-time and variable-hour work logs. ([Source Code](https://github.com/traggo/server))
+* [Titra](https://titra.io) [![GitHub stars](https://img.shields.io/github/stars/titraio/titra?style=social&color=white)](https://github.com/titraio/titra/stargazers) - Open-source team time-tracking application supporting weekly/monthly hour audits across stability and measurement periods. ([Source Code](https://github.com/titraio/titra))
+* [anuko Time Tracker](https://www.anuko.com) [![GitHub stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers) - Open-source web-based time tracking system for monitoring part-time and seasonal employee hours across stability and measurement periods. ([Source Code](https://github.com/anuko/timetracker))
 
 
 
