@@ -1,42 +1,34 @@
-# Awesome-ACA-Healthcare-Compliance
+# Awesome ACA & Healthcare Compliance Software [![Awesome](https://awesome.re)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-ACA-Healthcare-Compliance?style=social)](https://github.com/ishandutta2007/Awesome-ACA-Healthcare-Compliance/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
-# Awesome ACA & Healthcare Compliance [![Awesome](https://awesome.re)](https://awesome.re)
+> **The definitive curated directory of open-source Affordable Care Act (ACA) compliance tools, HRIS & payroll benefits administration systems, IRS Form 1094-C / 1095-C e-filing & PDF/XML libraries, HL7 FHIR / HIPAA healthcare interoperability engines, policy microsimulation models, and commercial ACA compliance SaaS platforms (with pricing, free-tier/trial limits, and company scale comparisons).**
 
-
-
-Top ACA Healthcare Compliance (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source Affordable Care Act (ACA) & healthcare compliance software, HRIS & payroll benefits administration suites, healthcare data interoperability (FHIR/HL7) standards, IRS Form 1094-C/1095-C automation libraries, policy microsimulation engines, and commercial SaaS/hosted compliance platforms.
-
-
+🌟 *Find this resource helpful for ACA reporting, ALE hours tracking, or healthcare regtech? [Star this repository](https://github.com/ishandutta2007/Awesome-ACA-Healthcare-Compliance/stargazers) to help others discover it!* 🌟
 
 ## Contents
 
-
-
+- [Key ACA Compliance Workflows & Standards](#key-aca-compliance-workflows--standards)
 - [Open-Source Software](#open-source-software)
-
   - [Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking](#full-featured-hris-erp--payroll-with-benefits--hours-tracking)
-
   - [Healthcare Data Interoperability, Claims & Compliance Engines](#healthcare-data-interoperability-claims--compliance-engines)
-
   - [IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries](#irs-form-1094-c--1095-c-pdf-xml--e-file-libraries)
-
   - [ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines](#aca-eligibility-subsidy--healthcare-policy-simulation-engines)
-
   - [Employee Time & Hours-of-Service Tracking Tools](#employee-time--hours-of-service-tracking-tools)
-
 - [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
   - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-
 - [Contributing](#contributing)
-
 - [License](#license)
 
+---
 
+## Key ACA Compliance Workflows & Standards
+
+Organizations and engineering teams building or procuring **ACA & healthcare compliance software** typically address five core regulatory workstreams:
+
+- **ALE & Full-Time Equivalent (FTE) Tracking:** Monitoring variable-hour, part-time, and seasonal employee hours against the 30 hours/week (130 hours/month) threshold across standard and look-back measurement/stability periods.
+- **IRS Form 1094-C & 1095-C Generation and AIR E-Filing:** Populating Offer of Coverage (Line 14) and Safe Harbor (Line 16) codes, validating XML transmissions against official IRS ACA Information Returns (AIR) XSD schemas, and mitigating **IRS Letter 226J** penalties under Section 4980H.
+- **Affordability Safe Harbors:** Modeling employee premium contributions using W-2, Rate of Pay, and Federal Poverty Level (FPL) safe harbors alongside ACA Premium Tax Credit (PTC) rules.
+- **State Individual Mandate Filings:** Supporting parallel healthcare coverage filings required in **California (FTB), New Jersey, Massachusetts, Rhode Island, and Washington, D.C.**
+- **Healthcare Interoperability & Privacy:** Implementing **HL7 FHIR R4**, **HIPAA EDI X12** (270/271 eligibility, 834 enrollment, 837 claims), PHI de-identification, and CMS Transparency in Coverage data schemas.
 
 ---
 
@@ -139,3 +131,17 @@ The dedicated global ACA compliance software niche is estimated at **~$300 milli
 | [Tango Health (Benefitfocus)](https://benefitfocus.com) | Full-service ACA compliance software and managed service offering automated data aggregation, line-code generation, and IRS penalty resolution. | ~$5M–$25M pre-acquisition est. revenue (acquired by Benefitfocus / Voya Financial, $570M buyout) | Core platform ~$2–$4+ PUPM via Benefitfocus; ACA managed services quoted by PEPY/per-form (legacy Decision Assist Standard had $0 baseline tier) | 0-day free trial (no free tier; requires sales demo and PHI/payroll data scoping) |
 | [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) | Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance. | ~$5.5M est. annual revenue (~47 employees) | Starts at $1,500/yr (entry-level annual subscription); optional print-and-mail fulfillment ~$3.50/form | 0-day self-serve free trial (no free tier; offers free consultation and custom software demo) |
 | [BoomTax](https://boomtax.com) | Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching. | Privately held, undisclosed revenue (lean boutique team founded 2015; 40,000+ business customers) | Volume-tiered pay-per-form starting as low as $0.69/form for 1095-B/1095-C e-filing (no annual subscription or setup fees) | Unlimited-day free-to-start tier (free account setup, Excel/XML/QuickBooks import & IRS validation; pay only to e-file, download, or print/mail) |
+
+---
+
+## Contributing
+
+Contributions are welcome! To add an open-source ACA compliance tool, HL7/FHIR engine, IRS Form 1094-C/1095-C library, or commercial SaaS platform:
+
+1. Fork this repository and create a feature branch.
+2. Add the project to the appropriate category—keep **open-source entries sorted descending by GitHub/GitLab stars** (with the `style=social&color=white` star badge linking to its stargazers page) and **SaaS entries sorted descending by company revenue/valuation** (with specific pricing and free-tier/trial limits).
+3. Submit a pull request with a brief summary of the tool and verified links.
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE).
