@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome ACA & Healthcare Compliance Software Banner" width="100%" />
+</p>
+
 # Awesome ACA & Healthcare Compliance Software [![Awesome](https://awesome.re)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-ACA-Healthcare-Compliance?style=social)](https://github.com/ishandutta2007/Awesome-ACA-Healthcare-Compliance/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
 > **The definitive curated directory of open-source Affordable Care Act (ACA) compliance tools, HRIS & payroll benefits administration systems, IRS Form 1094-C / 1095-C e-filing & PDF/XML libraries, HL7 FHIR / HIPAA healthcare interoperability engines, policy microsimulation models, and commercial ACA compliance SaaS platforms (with pricing, free-tier/trial limits, and company scale comparisons).**

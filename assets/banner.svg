@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Awesome ACA &amp; Healthcare Compliance Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071124" />
+      <stop offset="52%" stop-color="#0d2542" />
+      <stop offset="100%" stop-color="#09384f" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09152b" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0f2342" stop-opacity="0.92" />
+    </linearGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.12" />
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Layer 1: Background & Grid -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="360" rx="16" fill="url(#gridPattern)" />
+
+  <!-- Animated Ambient Orbs (Background Only) -->
+  <circle cx="180" cy="70" r="150" fill="url(#orbCyan)">
+    <animate attributeName="r" values="140;175;140" dur="7s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="7s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1030" cy="260" r="170" fill="url(#orbEmerald)">
+    <animate attributeName="r" values="155;190;155" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="8s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Layer 2: Dynamic Compliance Pipeline & Pulse Wave (Right & Bottom Margins) -->
+  <!-- Bottom Healthcare ECG / Data Pulse Line (y=325, well below foreground card) -->
+  <path d="M 40 326 L 260 326 L 278 312 L 292 340 L 308 302 L 324 336 L 338 326 L 760 326 L 778 314 L 792 338 L 806 306 L 820 334 L 834 326 L 1160 326"
+        fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.55"
+        stroke-dasharray="14 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="2.5s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Right-side Animated Architecture Flow Nodes (x: 775..1152, zero overlap with title) -->
+  <g id="pipeline-diagram">
+    <!-- Animated Flow Connectors -->
+    <path d="M 964 98 L 964 146" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 5">
+      <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.4s" repeatCount="indefinite" />
+    </path>
+    <path d="M 915 198 L 868 238" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="6 5">
+      <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.4s" repeatCount="indefinite" />
+    </path>
+    <path d="M 1013 198 L 1060 238" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="6 5">
+      <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.4s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Node 1: HRIS & Payroll -->
+    <rect x="854" y="46" width="220" height="52" rx="10" fill="#0d1e3a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5" />
+    <circle cx="876" cy="72" r="5" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="892" y="68" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">HRIS &amp; Payroll Feeds</text>
+    <text x="892" y="85" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Hours of Service • ALE Status</text>
+
+    <!-- Node 2: ACA 4980H Engine -->
+    <rect x="844" y="146" width="240" height="54" rx="10" fill="#0d2240" stroke="#2dd4bf" stroke-opacity="0.65" stroke-width="1.5" />
+    <circle cx="866" cy="173" r="5" fill="#2dd4bf" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="882" y="169" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">ACA §4980H Rules Engine</text>
+    <text x="882" y="186" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Safe Harbors • Look-Back Periods</text>
+
+    <!-- Node 3A: IRS AIR XML -->
+    <rect x="780" y="238" width="172" height="54" rx="10" fill="#0b2038" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5" />
+    <circle cx="799" cy="265" r="4.5" fill="#38bdf8">
+      <animate attributeName="r" values="3.5;5.5;3.5" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="813" y="261" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">IRS 1094-C / 1095-C</text>
+    <text x="813" y="277" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">AIR XML &amp; PDF E-File</text>
+
+    <!-- Node 3B: HL7 FHIR & HIPAA -->
+    <rect x="974" y="238" width="176" height="54" rx="10" fill="#0b2434" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5" />
+    <circle cx="993" cy="265" r="4.5" fill="#34d399">
+      <animate attributeName="r" values="5.5;3.5;5.5" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="1007" y="261" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">HL7 FHIR &amp; HIPAA</text>
+    <text x="1007" y="277" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">X12 EDI • Payer Data</text>
+  </g>
+
+  <!-- Layer 3: Foreground Title & Subtitle Card (Always on Top, Never Obscured) -->
+  <g id="foreground-hero">
+    <rect x="44" y="42" width="700" height="256" rx="16" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" />
+    <!-- Top Accent Bar -->
+    <rect x="44" y="42" width="700" height="4" rx="2" fill="url(#accentGrad)" />
+
+    <!-- Eyebrow Pill -->
+    <rect x="74" y="68" width="244" height="26" rx="13" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="90" cy="81" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="102" y="85" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">CURATED OPEN-SOURCE &amp; SAAS</text>
+
+    <!-- Main Title -->
+    <text x="74" y="138" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-0.5">Awesome ACA &amp; Healthcare</text>
+    <text x="74" y="182" fill="url(#accentGrad)" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-0.5">Compliance Software</text>
+
+    <!-- Subtitle -->
+    <text x="74" y="218" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="500">IRS 1094-C / 1095-C • Section 4980H • HL7 FHIR • HRIS &amp; SaaS Matrix</text>
+
+    <!-- Static Foreground Feature Pills (Cleanly aligned inside hero card) -->
+    <g transform="translate(74, 240)">
+      <rect x="0" y="0" width="128" height="28" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.4" />
+      <text x="64" y="18" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">IRS AIR E-File</text>
+
+      <rect x="140" y="0" width="144" height="28" rx="6" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.4" />
+      <text x="212" y="18" text-anchor="middle" fill="#ccfbf1" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">ALE Hours Tracking</text>
+
+      <rect x="296" y="0" width="138" height="28" rx="6" fill="#1e293b" stroke="#34d399" stroke-opacity="0.4" />
+      <text x="365" y="18" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">HIPAA &amp; FHIR R4</text>
+
+      <rect x="446" y="0" width="146" height="28" rx="6" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.4" />
+      <text x="519" y="18" text-anchor="middle" fill="#e0e7ff" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">SaaS Pricing Matrix</text>
+    </g>
+  </g>
+</svg>
