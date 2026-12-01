@@ -30,6 +30,8 @@ A curated list of the best open-source Affordable Care Act (ACA) & healthcare co
 
 - [SaaS / Hosted Platforms](#saas--hosted-platforms)
 
+  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [Contributing](#contributing)
 
 - [License](#license)
@@ -133,6 +135,10 @@ A curated list of the best open-source Affordable Care Act (ACA) & healthcare co
 
 
 ## SaaS / Hosted Platforms
+
+### Sector Overview & Market Dynamics
+
+The dedicated global ACA compliance software niche is estimated at **~$300 million annually** (embedded within the multi-billion-dollar U.S. HR, payroll, and regulatory tax compliance market), driven by ongoing IRS Section 4980H enforcement, e-file threshold mandates, and state-level healthcare reporting (CA, NJ, MA, RI, DC). Rather than a winner-take-all market, the sector is **fragmented** across large HCM/payroll incumbents (ADP, Equifax), enterprise tax and benefits suites (Sovos, Benefitfocus), and specialized ACA point solutions (Trusaic, SyncStream, Greenshades, Integrity Data, BoomTax) competing by employer size, ERP ecosystem, and filing volume.
 
 | Platform | Overview | Company Size (Revenue / Valuation) | Pricing | Free Tier Limits |
 | :--- | :--- | :--- | :--- | :--- |
