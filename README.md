@@ -20,6 +20,8 @@
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
   - [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 - [🤝 Contributing](#-contributing)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 - [📜 License](#-license)
 
 ---
@@ -145,6 +147,21 @@ Contributions are welcome! To add an open-source ACA compliance tool, HL7/FHIR e
 1. Fork this repository and create a feature branch.
 2. Add the project to the appropriate category—keep **open-source entries sorted descending by GitHub/GitLab stars** (with the `style=social&color=white` star badge linking to its stargazers page) and **SaaS entries sorted descending by company revenue/valuation** (with specific pricing and free-tier/trial limits).
 3. Submit a pull request with a brief summary of the tool and verified links.
+
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-ACA-Healthcare-Compliance&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-ACA-Healthcare-Compliance&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome ACA & Healthcare Compliance Software**! 🙏
+
+If this curated directory helped you or your team with ACA reporting, HL7 FHIR interoperability, or healthcare compliance research, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new open-source tools or updated SaaS benchmarks
+- 📢 **Sharing** it with your engineering, HR, or healthcare compliance network
+
+☕ **[Buy me a coffee on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation!
 
 ## 📜 License
 
