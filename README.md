@@ -8,39 +8,39 @@
 
 🌟 *Find this resource helpful for ACA reporting, ALE hours tracking, or healthcare regtech? [Star this repository](https://github.com/ishandutta2007/Awesome-ACA-Healthcare-Compliance/stargazers) to help others discover it!* 🌟
 
-## Contents
+## 📑 Contents
 
-- [Key ACA Compliance Workflows & Standards](#key-aca-compliance-workflows--standards)
-- [Open-Source Software](#open-source-software)
-  - [Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking](#full-featured-hris-erp--payroll-with-benefits--hours-tracking)
-  - [Healthcare Data Interoperability, Claims & Compliance Engines](#healthcare-data-interoperability-claims--compliance-engines)
-  - [IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries](#irs-form-1094-c--1095-c-pdf-xml--e-file-libraries)
-  - [ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines](#aca-eligibility-subsidy--healthcare-policy-simulation-engines)
-  - [Employee Time & Hours-of-Service Tracking Tools](#employee-time--hours-of-service-tracking-tools)
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-  - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [Contributing](#contributing)
-- [License](#license)
+- [🧭 Key ACA Compliance Workflows & Standards](#-key-aca-compliance-workflows--standards)
+- [💻 Open-Source Software](#-open-source-software)
+  - [🏢 Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking](#-full-featured-hris-erp--payroll-with-benefits--hours-tracking)
+  - [🏥 Healthcare Data Interoperability, Claims & Compliance Engines](#-healthcare-data-interoperability-claims--compliance-engines)
+  - [📄 IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries](#-irs-form-1094-c--1095-c-pdf-xml--e-file-libraries)
+  - [📊 ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines](#-aca-eligibility-subsidy--healthcare-policy-simulation-engines)
+  - [⏱️ Employee Time & Hours-of-Service Tracking Tools](#️-employee-time--hours-of-service-tracking-tools)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+  - [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🤝 Contributing](#-contributing)
+- [📜 License](#-license)
 
 ---
 
-## Key ACA Compliance Workflows & Standards
+## 🧭 Key ACA Compliance Workflows & Standards
 
 Organizations and engineering teams building or procuring **ACA & healthcare compliance software** typically address five core regulatory workstreams:
 
-- **ALE & Full-Time Equivalent (FTE) Tracking:** Monitoring variable-hour, part-time, and seasonal employee hours against the 30 hours/week (130 hours/month) threshold across standard and look-back measurement/stability periods.
-- **IRS Form 1094-C & 1095-C Generation and AIR E-Filing:** Populating Offer of Coverage (Line 14) and Safe Harbor (Line 16) codes, validating XML transmissions against official IRS ACA Information Returns (AIR) XSD schemas, and mitigating **IRS Letter 226J** penalties under Section 4980H.
-- **Affordability Safe Harbors:** Modeling employee premium contributions using W-2, Rate of Pay, and Federal Poverty Level (FPL) safe harbors alongside ACA Premium Tax Credit (PTC) rules.
-- **State Individual Mandate Filings:** Supporting parallel healthcare coverage filings required in **California (FTB), New Jersey, Massachusetts, Rhode Island, and Washington, D.C.**
-- **Healthcare Interoperability & Privacy:** Implementing **HL7 FHIR R4**, **HIPAA EDI X12** (270/271 eligibility, 834 enrollment, 837 claims), PHI de-identification, and CMS Transparency in Coverage data schemas.
+- ⏱️ **ALE & Full-Time Equivalent (FTE) Tracking:** Monitoring variable-hour, part-time, and seasonal employee hours against the 30 hours/week (130 hours/month) threshold across standard and look-back measurement/stability periods.
+- 📄 **IRS Form 1094-C & 1095-C Generation and AIR E-Filing:** Populating Offer of Coverage (Line 14) and Safe Harbor (Line 16) codes, validating XML transmissions against official IRS ACA Information Returns (AIR) XSD schemas, and mitigating **IRS Letter 226J** penalties under Section 4980H.
+- 💰 **Affordability Safe Harbors:** Modeling employee premium contributions using W-2, Rate of Pay, and Federal Poverty Level (FPL) safe harbors alongside ACA Premium Tax Credit (PTC) rules.
+- 🏛️ **State Individual Mandate Filings:** Supporting parallel healthcare coverage filings required in **California (FTB), New Jersey, Massachusetts, Rhode Island, and Washington, D.C.**
+- 🔐 **Healthcare Interoperability & Privacy:** Implementing **HL7 FHIR R4**, **HIPAA EDI X12** (270/271 eligibility, 834 enrollment, 837 claims), PHI de-identification, and CMS Transparency in Coverage data schemas.
 
 ---
 
 
 
-## Open-Source Software
+## 💻 Open-Source Software
 
-### Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking
+### 🏢 Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking
 
 * [Odoo HR & Payroll](https://www.odoo.com) [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Modular open-source ERP and HR suite supporting full-time/part-time employee classification, employer-sponsored healthcare deductions, and compliance reporting. ([Source Code](https://github.com/odoo/odoo))
 * [ERPNext](https://erpnext.com) [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) - Full-featured open-source ERP platform integrating employee records, payroll structures, leave/attendance logs, and statutory benefit deductions. ([Source Code](https://github.com/frappe/erpnext))
@@ -54,7 +54,7 @@ Organizations and engineering teams building or procuring **ACA & healthcare com
 * [IceHrm](https://icehrm.com) [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) - Open-source HRIS platform supporting employee status tracking, payroll benefit deductions, and hours-of-service monitoring for ALE status. ([Source Code](https://github.com/gamonoid/icehrm))
 * [Sentrifugo](http://www.sentrifugo.com) [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers) - Free and open-source human resource management system with employee self-service, benefits management, and workforce analytics. ([Source Code](https://github.com/sapplica/sentrifugo))
 
-### Healthcare Data Interoperability, Claims & Compliance Engines
+### 🏥 Healthcare Data Interoperability, Claims & Compliance Engines
 
 * [Lynis](https://cisofy.com/lynis/) [![GitHub stars](https://img.shields.io/github/stars/CISOfy/lynis?style=social&color=white)](https://github.com/CISOfy/lynis/stargazers) - Open-source security auditing tool assisting healthcare and HR infrastructure teams with HIPAA, ISO 27001, and PCI DSS compliance hardening. ([Source Code](https://github.com/CISOfy/lynis))
 * [OpenMed](https://github.com/maziyarpanahi/openmed) [![GitHub stars](https://img.shields.io/github/stars/maziyarpanahi/openmed?style=social&color=white)](https://github.com/maziyarpanahi/openmed/stargazers) - Local-first open-source healthcare AI toolkit for clinical named-entity recognition and HIPAA PII/PHI de-identification on self-hosted hardware.
@@ -73,7 +73,7 @@ Organizations and engineering teams building or procuring **ACA & healthcare com
 * [CMS Beneficiary FHIR Data (BFD)](https://github.com/CMSgov/beneficiary-fhir-data) [![GitHub stars](https://img.shields.io/github/stars/CMSgov/beneficiary-fhir-data?style=social&color=white)](https://github.com/CMSgov/beneficiary-fhir-data/stargazers) - Official CMS API serving beneficiary demographic, enrollment, and claims data in HL7 FHIR format.
 * [openIMIS](https://openimis.org) [![GitHub stars](https://img.shields.io/github/stars/openimis/openimis-dist_dkr?style=social&color=white)](https://github.com/openimis/openimis-dist_dkr/stargazers) - Open-source Insurance Management Information System for managing health insurance beneficiaries, claims, contributions, and policy compliance. ([Source Code](https://github.com/openimis/openimis-dist_dkr))
 
-### IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries
+### 📄 IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries
 
 * [Documenso](https://documenso.com) [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers) - Open-source electronic signature platform useful for collecting employee electronic consent for digital Form 1095-C delivery and HIPAA authorizations. ([Source Code](https://github.com/documenso/documenso))
 * [pypdf](https://pypdf.readthedocs.io) [![GitHub stars](https://img.shields.io/github/stars/py-pdf/pypdf?style=social&color=white)](https://github.com/py-pdf/pypdf/stargazers) - Pure-Python PDF library for programmatically filling, merging, splitting, and encrypting IRS Form 1094-C and 1095-C recipient packages. ([Source Code](https://github.com/py-pdf/pypdf))
@@ -88,7 +88,7 @@ Organizations and engineering teams building or procuring **ACA & healthcare com
 * [python-xmlsec](https://github.com/xmlsec/python-xmlsec) [![GitHub stars](https://img.shields.io/github/stars/xmlsec/python-xmlsec?style=social&color=white)](https://github.com/xmlsec/python-xmlsec/stargazers) - Python bindings for XML Security Library (XMLDSig/WS-Security) used to digitally sign IRS AIR A2A SOAP transmission envelopes.
 * [ReportLab](https://www.reportlab.com) [![GitHub stars](https://img.shields.io/github/stars/MrBitBucket/reportlab-mirror?style=social&color=white)](https://github.com/MrBitBucket/reportlab-mirror/stargazers) - Open-source Python library for generating batch employee healthcare coverage statements and printable 1095-C recipient copies. ([Source Code Mirror](https://github.com/MrBitBucket/reportlab-mirror))
 
-### ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines
+### 📊 ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines
 
 * [Tax-Calculator](https://taxcalc.pslmodels.org) [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers) - Open-source US federal individual income tax simulation model useful for modeling ACA affordability safe harbors (W-2, Rate of Pay, FPL). ([Source Code](https://github.com/PSLmodels/Tax-Calculator))
 * [OpenFisca Core](https://openfisca.org) [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers) - Open-source rules-as-code engine framework for encoding statutory ACA Full-Time Equivalent (FTE) thresholds, look-back measurement periods, and affordability rules. ([Source Code](https://github.com/openfisca/openfisca-core))
@@ -99,7 +99,7 @@ Organizations and engineering teams building or procuring **ACA & healthcare com
 * [MyFriendBen Benefits API](https://github.com/MyFriendBen/benefits-api) [![GitHub stars](https://img.shields.io/github/stars/MyFriendBen/benefits-api?style=social&color=white)](https://github.com/MyFriendBen/benefits-api/stargazers) - Open-source rules API evaluating household eligibility across ACA, Medicaid, SNAP, and tax credit programs.
 * [OpenTaxSolver](https://opentaxsolver.sourceforge.net) [![GitHub stars](https://img.shields.io/github/stars/robertdigital/OpenTaxSolver?style=social&color=white)](https://github.com/robertdigital/OpenTaxSolver/stargazers) - Free, open-source program for calculating US Federal tax schedules including ACA health coverage reporting inputs. ([Official SourceForge](https://sourceforge.net/projects/opentaxsolver/) / [GitHub Mirror](https://github.com/robertdigital/OpenTaxSolver))
 
-### Employee Time & Hours-of-Service Tracking Tools
+### ⏱️ Employee Time & Hours-of-Service Tracking Tools
 
 * [ActivityWatch](https://activitywatch.net) [![GitHub stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers) - Cross-platform, privacy-first automated time tracker for auditing employee work hours locally. ([Source Code](https://github.com/ActivityWatch/activitywatch))
 * [OpenProject](https://www.openproject.org) [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers) - Enterprise open-source project and workforce management suite with detailed employee time-tracking and reporting logs. ([Source Code](https://github.com/opf/openproject))
@@ -117,9 +117,9 @@ Organizations and engineering teams building or procuring **ACA & healthcare com
 
 
 
-## SaaS / Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
-### Sector Overview & Market Dynamics
+### 📈 Sector Overview & Market Dynamics
 
 The dedicated global ACA compliance software niche is estimated at **~$300 million annually** (embedded within the multi-billion-dollar U.S. HR, payroll, and regulatory tax compliance market), driven by ongoing IRS Section 4980H enforcement, e-file threshold mandates, and state-level healthcare reporting (CA, NJ, MA, RI, DC). Rather than a winner-take-all market, the sector is **fragmented** across large HCM/payroll incumbents (ADP, Equifax), enterprise tax and benefits suites (Sovos, Benefitfocus), and specialized ACA point solutions (Trusaic, SyncStream, Greenshades, Integrity Data, BoomTax) competing by employer size, ERP ecosystem, and filing volume.
 
@@ -138,7 +138,7 @@ The dedicated global ACA compliance software niche is estimated at **~$300 milli
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 Contributions are welcome! To add an open-source ACA compliance tool, HL7/FHIR engine, IRS Form 1094-C/1095-C library, or commercial SaaS platform:
 
@@ -146,6 +146,6 @@ Contributions are welcome! To add an open-source ACA compliance tool, HL7/FHIR e
 2. Add the project to the appropriate category—keep **open-source entries sorted descending by GitHub/GitLab stars** (with the `style=social&color=white` star badge linking to its stargazers page) and **SaaS entries sorted descending by company revenue/valuation** (with specific pricing and free-tier/trial limits).
 3. Submit a pull request with a brief summary of the tool and verified links.
 
-## License
+## 📜 License
 
 This repository is licensed under the [MIT License](LICENSE).
